@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>All Projects | Rimba H. H</title>
+    <meta
+      name="description"
+      content="Complete projects portfolio of Rimba Harits Hartanto, including control, IIoT, instrumentation, robotics, and data analysis projects."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="index.html">Rimba H. H</a>
+        <nav class="main-nav">
+          <a href="index.html#about">About</a>
+          <a href="index.html#experience">Experience</a>
+          <a href="index.html#projects">Featured</a>
+          <a href="index.html#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section">
+        <div class="container projects-page-head">
+          <p class="eyebrow">Portfolio Archive</p>
+          <h1>All Projects with Photos</h1>
+          <p class="lead">
+            A complete view of my project portfolio across control systems, IIoT, robotics, instrumentation,
+            system design, and data analysis.
+          </p>
+        </div>
+      </section>
+
+      <section class="section section-alt">
+        <div class="container projects-list">
+          <div class="projects-filters" role="group" aria-label="Filter projects by domain">
+            <button class="btn btn-ghost project-filter-btn is-active" type="button" data-filter="all">All</button>
+            <button class="btn btn-ghost project-filter-btn" type="button" data-filter="control">Control</button>
+            <button class="btn btn-ghost project-filter-btn" type="button" data-filter="iiot">IIoT</button>
+            <button class="btn btn-ghost project-filter-btn" type="button" data-filter="instrumentation">Instrumentation</button>
+            <button class="btn btn-ghost project-filter-btn" type="button" data-filter="robotics">Robotics</button>
+            <button class="btn btn-ghost project-filter-btn" type="button" data-filter="data">Data</button>
+            <button class="btn btn-ghost project-filter-btn" type="button" data-filter="education">Education</button>
+          </div>
+
+          <article class="card project-card detailed projects-page-card" data-domain="control robotics">
+            <div class="project-header">
+              <h3>[Control] Advanced Trajectory Control: LQR vs. PID in a 2-DOF & 3-DOF Robotic Manipulator</h3>
+              <span class="project-type">Sep 2025 - Dec 2025</span>
+            </div>
+            <p class="project-desc">
+              Comparative multivariable control study for 2-DOF and 3-DOF robotic arms with static and dynamic trajectory tracking.
+              The project included inverse kinematics, nonlinear dynamics modeling, linearization, and state-space implementation.
+            </p>
+            <div class="project-media-grid three-col">
+              <img src="Advanced Trajectory Control LQR vs PID in a 2-DOF & 3-DOF Robotic Manipulator (1).png" alt="Trajectory control project visual 1" />
+              <img src="Advanced Trajectory Control LQR vs PID in a 2-DOF & 3-DOF Robotic Manipulator (2).png" alt="Trajectory control project visual 2" />
+              <img src="Advanced Trajectory Control LQR vs PID in a 2-DOF & 3-DOF Robotic Manipulator (3).png" alt="Trajectory control project visual 3" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="iiot">
+            <div class="project-header">
+              <h3>[Industrial IIoT] Automated Dual-Track Conveyor: IIoT Integration with PLC and MQTT</h3>
+              <span class="project-type">Sep 2025 - Dec 2025</span>
+            </div>
+            <p class="project-desc">
+              Built a dual-track circular conveyor for metal and non-metal sorting using PLC-based control,
+              MQTT communication, and a web HMI for real-time monitoring and control.
+            </p>
+            <div class="project-media-grid two-col">
+              <img src="IIOT.jpg" alt="Industrial IIoT conveyor project visual 1" />
+              <img src="IIOT (2).png" alt="Industrial IIoT conveyor project visual 2" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="instrumentation">
+            <div class="project-header">
+              <h3>[Instrumentation] Piezoelectric Vibration Measurement using Digilent Analog Discovery Studio</h3>
+              <span class="project-type">Nov 2024 - Jan 2025</span>
+            </div>
+            <p class="project-desc">
+              Developed vibration measurement and signal conditioning setup with piezoelectric sensing,
+              covering normal and faulty motor frequency analysis.
+            </p>
+            <div class="project-media-grid two-col">
+              <img src="[Instrumentation] Piezoelectric Vibration Measurement using Digilent Analog Discovery Studio.png" alt="Piezoelectric instrumentation project visual 1" />
+              <img src="[Instrumentation] Piezoelectric Vibration Measurement using Digilent Analog Discovery Studio (2).png" alt="Piezoelectric instrumentation project visual 2" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="robotics">
+            <div class="project-header">
+              <h3>[Robotics] Holonomic Soccer Robot</h3>
+              <span class="project-type">Mar 2024 - Jun 2024</span>
+            </div>
+            <p class="project-desc">
+              Designed and built a 25x25 cm holonomic robot with omni-wheels, ESP32 control,
+              Android communication, dribbler mechanism, and kicker subsystem.
+            </p>
+            <div class="project-media-grid two-col">
+              <img src="Holonomic Soccer Robot.png" alt="Holonomic soccer robot visual 1" />
+              <img src="Holonomic Soccer Robot (2).png" alt="Holonomic soccer robot visual 2" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="control">
+            <div class="project-header">
+              <h3>[System Design] Fan Temperature Control</h3>
+              <span class="project-type">Nov 2023 - Dec 2023</span>
+            </div>
+            <p class="project-desc">
+              Implemented a fan temperature control system without microcontrollers using LM35,
+              LM358, and IRF540 with full circuit and PCB design.
+            </p>
+            <div class="project-media-grid two-col">
+              <img src="[System Design] Fan Temperature Control.png" alt="Fan temperature control system visual 1" />
+              <img src="[System Design] Fan Temperature Control 2.png" alt="Fan temperature control system visual 2" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="data">
+            <div class="project-header">
+              <h3>[Data Analysis] Analyzing the Impact of COVID-19 on Indonesia's Economic Sectors</h3>
+              <span class="project-type">Jun 2023 - Jul 2023</span>
+            </div>
+            <p class="project-desc">
+              Performed exploratory data analysis using Jupyter Notebook, Pandas, Matplotlib, and scikit-learn
+              to evaluate pandemic-wave impact across Indonesian economic sectors.
+            </p>
+            <div class="project-media-grid two-col">
+              <img src="[Data Analysis] Analyzing the Impact of COVID-19 on Indonesia's Economic Sectors.jpeg" alt="COVID-19 economic data analysis visual 1" />
+              <img src="[Data Analysis] Analyzing the Impact of COVID-19 on Indonesia's Economic Sectors (2).jpeg" alt="COVID-19 economic data analysis visual 2" />
+            </div>
+            <p class="project-links">
+              <a href="https://github.com/rimhart/CompfestData2023" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
+            </p>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="robotics">
+            <div class="project-header">
+              <h3>[Robotics] Jacobi Re-build</h3>
+              <span class="project-type">May 2023 - Jun 2023</span>
+            </div>
+            <p class="project-desc">
+              Rebuilt the Jacobi omnidirectional robot with ROS-to-microcontroller command flow and
+              integrated cross-division implementation at Dagozilla ITB.
+            </p>
+            <div class="project-media-grid one-col">
+              <img src="[Robotics] Jacobi Re-build.jpeg" alt="Jacobi rebuild robot visual" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="robotics">
+            <div class="project-header">
+              <h3>[Robotics] Arduino-Powered Solar Car with Optocoupler Sensor</h3>
+              <span class="project-type">Feb 2023 - May 2023</span>
+            </div>
+            <p class="project-desc">
+              Built a solar-powered car with Arduino control and optocoupler-based wheel counting,
+              including electrical, mechanical, and aerodynamic design analysis.
+            </p>
+            <div class="project-media-grid one-col">
+              <img src="[Robotics] Arduino-Powered Solar Car with Optocoupler Sensor.jpeg" alt="Arduino powered solar car visual" />
+            </div>
+          </article>
+
+          <article class="card project-card detailed projects-page-card" data-domain="education">
+            <div class="project-header">
+              <h3>Academic Learning Resource Platform</h3>
+              <span class="project-type">Nov 2022 - Jul 2023</span>
+            </div>
+            <p class="project-desc">
+              Built and maintained learning resources for TPB FTI students, including tutorial content and
+              knowledge-sharing materials for mathematics and computation courses.
+            </p>
+            <p class="project-links">
+              <a href="https://akademikfti22.softr.app/" target="_blank" rel="noopener noreferrer">Visit Website</a>
+            </p>
+          </article>
+
+          <p id="projects-empty" class="projects-empty" hidden>No projects match this filter.</p>
+        </div>
+      </section>
+
+      <div id="image-lightbox" class="lightbox" hidden>
+        <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Close full image">Close</button>
+        <img id="lightbox-image" src="" alt="Expanded project image" />
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© <span id="year"></span> Rimba Harits Hartanto</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
